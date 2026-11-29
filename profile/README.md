@@ -27,6 +27,7 @@ Nyxion 生态由多个高度解耦、独立演进的核心子项目构成：
 |  **[Heredity](https://github.com/NyXion-EcoWarehouse/NyXion-Heredity)** | **适配器** | 为Gestalt链接外围 App 而生，原生兼容 OneBot 标准协议。*(开发中)* |
 |  **[Relay](https://github.com/NyXion-EcoWarehouse/NyXion-Relay)** | **流转** | 传递个人数据的通讯核心。*(暂未上线)* |
 |  **[Vita](https://github.com/NyXion-EcoWarehouse/NyXion-Vita)** | **健康** | 采集健康数据，传递给Gestalt的中枢。*(暂未上线)* |
+|  **[Ark](https://github.com/NyXion-EcoWarehouse/NyXion-Ark)** | **备份** | 为设备提供全量完整备份。*(暂未上线)* |
 |  **[Synapse](https://github.com/NyXion-EcoWarehouse/NyXion-Synapse)** | **端口映射** | 负责跨设备的底层网络穿透与点对点端口映射。*(暂未上线)* |
 |  **[Aegis](https://github.com/NyXion-EcoWarehouse/NyXion-Aegis)** | **安全** | 贯穿部分生态的安全免疫系统。*(暂未上线)* |
 
@@ -37,6 +38,7 @@ Nyxion 生态由多个高度解耦、独立演进的核心子项目构成：
 *   [NyXion-Heredity 配置说明](./NyXion-Heredity)
 *   [NyXion-Relay 配置说明](./NyXion-Relay)
 *   [NyXion-Vita 配置说明](./NyXion-Vita)
+*   [NyXion-Ark 配置说明](./NyXion-Ark)
 *   [NyXion-Synapse 配置说明](./NyXion-Synapse)
 *   [NyXion-Aegis 功能详解](./NyXion-Aegis)
 *   其实现在点哪个都没用，因为压根还没写。
