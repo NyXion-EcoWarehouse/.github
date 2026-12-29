@@ -22,7 +22,7 @@ Nyxion 生态由多个高度解耦、独立演进的核心子项目构成：
 
 | 模块 | 定位 | 核心能力 |
 | :--- | :--- | :--- |
-|  **[幻想生命](https://github.com/NyXion-EcoWarehouse/NyXion-Life)** | **？？？** | Gestalt高级版专享，暂时保密~ *(暂未上线)* |
+|  **[幻想生命](https://github.com/NyXion-EcoWarehouse/NyXion-Life)** | **？？？** | Gestalt高级版专享，暂时保密~ *(开发中)* |
 |  **[Gestalt](https://github.com/NyXion-EcoWarehouse/NyXion-Gestalt)** | **主脑** | 承载底层状态机、多级分片记忆库、整合多CLI框架的核心。它是整个生态的中枢神经系统。*(暂未上线)* |
 |  **[Heredity](https://github.com/NyXion-EcoWarehouse/NyXion-Heredity)** | **适配器** | 为Gestalt链接外围 App 而生，原生兼容 OneBot 标准协议。*(开发中)* |
 |  **[Relay](https://github.com/NyXion-EcoWarehouse/NyXion-Relay)** | **流转** | 传递个人数据的通讯核心。*(暂未上线)* |
